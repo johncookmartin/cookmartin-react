@@ -19,6 +19,7 @@ const Navbar: React.FC = () => {
   const [drawerOpen, setDrawerOpen] = useState(false);
   const oscar_url = import.meta.env.VITE_OSCAR_URL as string;
   const notecard_url = import.meta.env.VITE_NOTECARD_URL as string;
+  const movietrivia_url = import.meta.env.VITE_MOVIETRIVIA_URL as string;
   const isAuthenticated = useIsAuthenticated();
 
   const toggleDrawer =
@@ -43,6 +44,7 @@ const Navbar: React.FC = () => {
       label: 'Oscars App',
       path: oscar_url,
     },
+    { label: 'Movie Trivia', path: movietrivia_url },
     ...(isAuthenticated
       ? [{ label: 'Blob Upload', path: '/blob-upload' }]
       : []),
