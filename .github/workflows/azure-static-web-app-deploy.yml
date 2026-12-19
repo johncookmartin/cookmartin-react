@@ -18,7 +18,7 @@ env:
   NODE_CACHE: npm
   VITE_OSCAR_URL: 'https://gray-smoke-085dcbb0f.4.azurestaticapps.net/'
   VITE_NOTECARD_URL: 'https://wonderful-smoke-0656e2d0f.4.azurestaticapps.net/'
-  VITE_MOVIETRIVIA_URL: '<MovieTrivia SWA URL>'
+  VITE_MOVIETRIVIA_URL: 'https://thankful-mud-0c074d60f.5.azurestaticapps.net/'
 
 jobs:
   build_and_deploy:
